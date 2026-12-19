@@ -244,6 +244,6 @@ texinfo_documents = [
 
 # Example configuration for intersphinx: refer to the Python standard library.
 intersphinx_mapping = {
-    'toolkit': ('http://docs.translatehouse.org/projects/translate-toolkit/en/latest/', None),
-    'pootle': ('http://docs.translatehouse.org/projects/pootle/en/latest/', None),
+    'toolkit': ('https://docs.translatehouse.org/projects/translate-toolkit/en/latest/', None),
+    'pootle': ('https://docs.translatehouse.org/projects/pootle/en/latest/', None),
 }
